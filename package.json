@@ -1,0 +1,25 @@
+{
+  "name": "ipflagcheck-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency, zero-log CLI for Bare IP GeoIP, Global RDAP, DoH PTR/DNSBL, and live Meta/YouTube exit-region verification (companion to https://ipflagcheck.cc)",
+  "type": "module",
+  "bin": {
+    "ipflagcheck": "./bin/ipflagcheck.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "homepage": "https://ipflagcheck.cc",
+  "keywords": [
+    "ip-checker",
+    "geoip",
+    "rdap",
+    "dnsbl",
+    "proxy-checker",
+    "meta",
+    "facebook",
+    "webrtc-leak",
+    "clash"
+  ],
+  "license": "MIT"
+}
